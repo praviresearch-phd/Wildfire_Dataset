@@ -1,2 +1,3 @@
 # Wildfire_Dataset
-Amazon wildfire image patch dataset with NDVI, NDWI, NBR, and LST features
+Multi-Modal Forest Fire Prediction Dataset- Amazon wildfire image patch dataset
+The study utilizes a custom wildfire remote sensing dataset developed from satellite imagery acquired from Sentinel-2, Landsat-8, and MODIS platforms. The dataset consists of two classes: Fire and Non_Fire, representing wildfire-affected and non-affected regions, respectively.
